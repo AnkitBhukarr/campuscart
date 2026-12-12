@@ -2,6 +2,8 @@
 
 Order from every shop at NIT Hamirpur and get it at your hostel. This repo holds the CampusCart app (one app for students and shops: it asks which you are when you sign in), the admin panel and their shared code. Team conventions are in [CLAUDE.md](CLAUDE.md).
 
+**Student website:** https://campuscart-nith.web.app · **Earlier MERN version:** [E-Commerce-Store](https://github.com/AnkitBhukarr/E-Commerce-Store)
+
 ## Set up your machine
 
 1. Install Node.js 24 LTS and Git.
